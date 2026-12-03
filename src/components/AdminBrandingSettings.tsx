@@ -438,7 +438,7 @@ const AdminBrandingSettings = ({
             <p className="text-xs text-muted-foreground line-clamp-2">
               {settingsForm.theme_meta_description || "Your platform description"}
             </p>
-            <p className="text-[10px] text-muted-foreground/60">zendoradigital.com</p>
+            <p className="text-[10px] text-muted-foreground/60">zenvoradigital.shop</p>
           </div>
         </div>
       </div>

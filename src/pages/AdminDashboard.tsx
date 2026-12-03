@@ -610,7 +610,7 @@ const AdminDashboard = () => {
                 { key: "tier_elite_delay_hours", label: "Elite Delay (hours)", placeholder: "6" },
                 { key: "tier_pro_delay_hours", label: "Pro Delay (hours)", placeholder: "12" },
                 { key: "tier_basic_delay_hours", label: "Basic Delay (hours)", placeholder: "24" },
-                { key: "support_email", label: "Support Email", placeholder: "support@zendoradigital.com" },
+                { key: "support_email", label: "Support Email", placeholder: "support@zenvoradigital.shop" },
               ].map(({ key, label, placeholder }) => (
                 <div key={key} className="space-y-2">
                   <Label className="text-xs text-muted-foreground">{label}</Label>

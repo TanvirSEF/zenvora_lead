@@ -271,7 +271,7 @@ export async function webhookHandler(req: Request, res: Response): Promise<void>
         realProductName: rawOrderId ? `Order #${rawOrderId.replace(/^ORD-/, '')}` : 'B2B Leads',
         metadata: {
           ...metadata,
-          source_bridge: 'zendoradigital.com',
+          source_bridge: 'zenvoradigital.shop',
         },
       })
 
@@ -315,7 +315,7 @@ export async function webhookHandler(req: Request, res: Response): Promise<void>
         declineCode: event.type,
         metadata: {
           ...metadata,
-          source_bridge: 'zendoradigital.com',
+          source_bridge: 'zenvoradigital.shop',
         },
       })
     }
@@ -360,7 +360,7 @@ export async function webhookHandler(req: Request, res: Response): Promise<void>
         declineCode: lastErr?.decline_code || lastErr?.code || 'payment_failed',
         metadata: {
           ...metadata,
-          source_bridge: 'zendoradigital.com',
+          source_bridge: 'zenvoradigital.shop',
         },
       })
     }

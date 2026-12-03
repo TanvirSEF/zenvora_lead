@@ -54,7 +54,7 @@ export interface GatewaySettlementPayload {
 
 export class BridgeService {
   /**
-   * Initiates a cloaked Stripe Checkout Session on Stripe Account #2 (zendoradigital.com)
+   * Initiates a cloaked Stripe Checkout Session on Stripe Account #3 (zenvoradigital.shop)
    */
   async initiateCheckout(input: InitiateCheckoutInput): Promise<InitiateCheckoutResult> {
     const targetMode = input.mode === 'live' ? 'live' : input.mode === 'test' ? 'test' : undefined
